@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://employeeservice-production.up.railway.app/api/:path*"
+    },
+    {
+      "source": "/leave-api/:path*",
+      "destination": "https://leaveservice-production-3edf0ac1.up.railway.app/api/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
